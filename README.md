@@ -1,5 +1,7 @@
 # BeeCode
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 BeeCode is an offline-first spaced-repetition app for practising LeetCode-style
 algorithm Problems. It runs on Android and desktop, schedules reviews with
 [bee-fsrs](https://github.com/bee-san/bee-fsrs) (FSRS-7, Kotlin), and lets you write
